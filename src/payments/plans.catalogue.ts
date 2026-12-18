@@ -5,6 +5,17 @@ export interface PlanDetails {
 }
 
 export const PLAN_CATALOGUE: Record<string, PlanDetails> = {
+  'group-1m-winter': {
+    amount: 75,
+    currency: 'USD',
+    description: 'Fluentia Winter Offer: Small group (16 classes, 1 month)',
+  },
+  'private-30-16-winter': {
+    amount: 126,
+    currency: 'USD',
+    description:
+      'Fluentia Winter Offer: Private speaking (16 sessions, 30 min each)',
+  },
   'group-1m': {
     amount: 100,
     currency: 'USD',
